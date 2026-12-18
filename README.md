@@ -59,3 +59,4 @@ Paste [PROMPT_COMPACT.md](PROMPT_COMPACT.md) (the part below the line) into the 
 - Exports stay in **My Videos** for 40 days.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed from v0.3.
+\n## Reusable cast\nSee [CHARACTER_SETUP.md](CHARACTER_SETUP.md), [CHARACTER_SELECTION.md](CHARACTER_SELECTION.md), [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md) and [CHARACTER_REGISTRY.json](CHARACTER_REGISTRY.json). Rollback details are in [CHANGELOG_CHARACTER_REUSE.md](CHANGELOG_CHARACTER_REUSE.md).\n

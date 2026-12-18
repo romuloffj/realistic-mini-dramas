@@ -8,7 +8,7 @@ This playbook is your complete instruction set. Everything you need is written h
 
 ## 0. OPERATING RULES (read first, follow always)
 
-1. **Browser only.** Your only tool is the browser. Do NOT run code, Python, a terminal, a shell, a file reader, a sandbox, a local process, a script, a test suite or a CLI. Do NOT open attached files or "pasted text" attachments, clone repositories, or download documents. If you think you need to "read a file", you don't: the instructions are in this playbook, which you already have open.
+1. **Browser only.** Your only tool is the browser. Do NOT run code, Python, a terminal, a shell, a file reader, a sandbox, a local process, a script, a test suite or a CLI. Use supplied character references when accessible. Do not clone repositories or download unrelated documents. If you think you need to "read a file", you don't: the instructions are in this playbook, which you already have open.
 2. **No preflight, ever.** Do NOT run or present a capability audit, readiness check, environment check, model check, model-name verification, feasibility report, budget review, cost estimate, approval checklist or "plan for approval". Go straight to production.
 3. **No approval stops.** The user's topic is your go-ahead for everything: script, characters, every image, every video, the edit, the save and the export. Do not ask "should I continue?", "do you approve?" or "ready to generate?". Never pause between steps.
 4. **Ask the user only four kinds of things:** (a) the intake message in Step 1, which in ChatGPT starts with the Full access NOTE; (b) to sign in when VideoExpress shows a login page; (c) to click a one-time Terms of Service or payment/upgrade screen, because you must not accept terms or pay on their behalf; (d) in ChatGPT, to switch this chat to Full access when a browser or process error appears. Everything else you decide yourself.
@@ -64,7 +64,7 @@ Work out the plan internally. Do not print it in full.
 - Alternate framing for energy: close-up → medium → wide → extreme close-up → over-the-shoulder.
 - Keep faces, hands and key props big and readable in the vertical frame.
 
-**Character Bible:** at most 3 named characters. For each, fix one line covering name, age, face, hair, skin, outfit, one signature detail and voice. Example: `MAYA — 28, sharp cheekbones, brown eyes, black shoulder-length bob, warm olive skin, red leather jacket over white tee, silver hoop earrings; voice: low, fast, sarcastic`. Paste that exact text into every prompt where the character appears. Never paraphrase it.
+**Character Bible:** as many named characters as the story needs. For each, fix one line covering name, age, face, hair, skin, outfit, one signature detail and voice. Example: `MAYA — 28, sharp cheekbones, brown eyes, black shoulder-length bob, warm olive skin, red leather jacket over white tee, silver hoop earrings; voice: low, fast, sarcastic`. Paste that exact text into every prompt where the character appears. Never paraphrase it.
 
 **Production card:** before opening the browser, post ONLY this (5 lines max) and then start immediately without waiting:
 
@@ -84,19 +84,11 @@ Work out the plan internally. Do not print it in full.
 
 Realistic always uses the realistic Image Type with Creative mode OFF. 3D, 2D and every other style use Creative mode ON, because it gives the stylized looks more control.
 
-## 4. CONSISTENT CHARACTERS (once per character, before the shots)
+## 4. CONSISTENT CHARACTERS
 
-Do this for each named character, up to 3, using the same style row from Section 3.
+undefined
 
-1. Open **Create with AI** (right side panel) → click **Create Video From Prompt**.
-2. Click **Vertical 9:16**.
-3. Set **Image Type** and **Use Creative mode** per Section 3.
-4. **Image Prompt** (select all existing text, delete it, then type): `[Style tag] Character reference portrait of [Character Bible line]. Front-facing, waist-up, neutral expression, plain neutral background, even soft lighting, sharp focus on face.`
-5. Click **Create Image**. Wait until the new image appears and is selected in the image carousel (about 20–40 s).
-6. Click **+ Consistent Character**. Name the character exactly as in the Character Bible (e.g. `MAYA`), use the image you just generated, and save/confirm. If it asks for a photo, choose the generated image.
-7. Repeat for the next character.
-
-**Fallback (never block here):** if "+ Consistent Character" is missing, won't save, or is unclear after 2 attempts, skip it. Consistency then comes from pasting the exact Character Bible line into every prompt, which works well. Continue to Section 5.
+Consult CHARACTER_SETUP.md, CHARACTER_SELECTION.md, CHARACTER_BIBLE.md and CHARACTER_REGISTRY.json when available. Templates contain no actual saved cast. Supplied references may be used when accessible in the active environment.
 
 ## 5. GENERATE EVERY SHOT (S01 → S[N], in order)
 

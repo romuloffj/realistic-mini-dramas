@@ -1,0 +1,1 @@
+# Character Bible template\n\nCopy per series. User-provided sheets and descriptions take precedence. Keep this file free of invented identities.\n\n- Series: \n- ID: CHAR-001\n- Name and aliases: \n- Face, skin, hair, build: \n- Outfit and distinguishing details: \n- Personality and voice: \n- Reference image path or URL: \n- VideoExpress library name: \n- Version / date: \n

@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "series": "",
+  "characters": [],
+  "note": "Template only. Verify each entry in VideoExpress before reuse. Character fields: id, name, library_name, reference, status, last_verified."
+}\n

@@ -24,7 +24,7 @@ The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https
 ## Only stop for
 A login page, a one-time Terms screen, or an out-of-credits screen. The user clicks it, says "done", and you continue where you stopped.
 
-## References
+## Character reuse\nBefore creating any portrait, read the series Character Bible and registry supplied or stored with the project. Open Use from Library and compare stable names, reference portraits and style. Reuse confirmed matches across episodes. Do not assume a registry entry proves that a library item still exists. Register only missing cast members, use supplied sheets when accessible, or generate a portrait, inspect it enlarged for identity and anatomy, then save and verify its name. Prepare all missing references together; if the current UI actually supports multiple-file upload, use it, otherwise upload and save each separately. Do not assert batch support without observing it. Keep a stable ID and record library name and reference in CHARACTER_REGISTRY.json when persistent editing is available; otherwise report the pending update. At each shot select only its visible characters and paste their Bible lines. Remove stale selections and verify. Respect actual UI selection limits; split a shot if necessary. If reuse or saving fails, retry, report the affected characters, and continue with Bible descriptions as a clearly disclosed fallback. Never create duplicates merely because a lookup is uncertain.\n\n## References
 - `references/videoexpress-ui-map.md`: every control, label, default and quirk
 - `references/fast-pacing-and-trim.md`: hook formulas, verb bank, banned words and the trim procedure with pixel math
 - `../../examples/`: complete storyboards (realistic, 3D, 2D) to imitate
