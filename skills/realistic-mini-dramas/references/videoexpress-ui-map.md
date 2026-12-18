@@ -34,7 +34,7 @@ Menu entries include: **Create Video From Prompt** (Image to Video · Lipsync HD
 - **Create Video** is often below the fold. Scroll inside the dialog with the mouse wheel.
 - The **Close** button is unreliable. Use the top-right **X**.
 - Element references go stale after every change. Re-read the page before each click so you don't toggle the wrong checkbox.
-- Generated images are 1088×1920 (vertical) and appear in a carousel. Make sure the new one is selected before you click Create Video.
+- Generated images are 1088×1920 (vertical) and appear in a carousel. With Consistent Character, wait for both new images. Enlarge EACH (magnifier or full preview). Check identity, people, face, hands, fingers, limbs and pose. If neither passes, click Create Image ONCE more and inspect both new images likewise. Pick best of all, even if flawed (report shot and defect). Select winner, click image Save/Salvar, verify saved and selected before animation. Reuse on video retry.
 - Creative mode and the image enhancer both rewrite the Image Prompt text in the box. That's expected with Creative mode ON.
 
 ### Submission results

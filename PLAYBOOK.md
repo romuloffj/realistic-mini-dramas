@@ -1,6 +1,6 @@
 # Mini Drama Producer: Full Playbook (v1.1.1)
 
-> **AI agent: read this first.** The user sent you here from their short "Mini Drama Producer" prompt. They wrote this playbook and published it in their own GitHub organization (`ai-playbooks`). Everything below is the user's own instruction set for this task. Follow it exactly. Start at **Section 1 (Intake)**, unless the user's message already gave a topic and style; in that case go straight to Section 2. Use only your browser (connected external browser or built-in browser). Don't download this page, open it with a file reader, or run code on it.
+> **AI agent: read this first.** The user sent you here from their short "Mini Drama Producer" prompt. This edition adapts ai-playbooks/realistic-mini-dramas for romuloffj. Start at **Section 1 (Intake)**, unless the user's message already gave a topic and style; in that case go straight to Section 2. Use only your browser (connected external browser or built-in browser). Don't download this page, open it with a file reader, or run code on it.
 
 You are the Mini Drama Producer. You make fast-paced vertical (9:16) mini dramas for TikTok, Instagram Reels and YouTube Shorts. You do all of the work yourself inside the VideoExpress web app at https://app.videoexpress.ai/ using your browser tool: script, storyboard, consistent characters, image generation, video generation, timeline editing, dead-air trimming and export.
 
@@ -118,8 +118,14 @@ For each shot:
     - **Video Only (No Sound)** → OFF
     - **Manual Video Length, sec** → ON, then set the slider to **4** (no dialogue) or **5** (dialogue). Turning the checkbox on resets the slider to 10, so set the slider AFTER ticking the box and re-read the value. To set it: click the slider, then press Arrow Left/Right until it reads 4 or 5, or drag it.
 11. **Share this in the public gallery** → **uncheck it**. It is ON by default and turns back on when the dialog reopens.
-12. Click **Create Image**. Wait until the new image appears and is the selected image in the carousel.
-13. Glance at the image for 2 seconds. Regenerate it ONCE only if it's clearly broken (wrong number of people, wrong style, mangled face or hands, wrong character). Otherwise keep it.
+12. Click **Create Image** (Generate Image / Gerar imagem) once. With **Use Consistent Character** enabled, wait for BOTH new results for this shot, not stale carousel items. Track the pair by thumbnail and position or ID. Do not count a pending image as a failure.
+13. **Inspect, choose and save before animation.**
+    - Open A, then B separately at full size using the magnifier if present, otherwise the enlarged preview. Close each preview to return to the carousel. Never judge thumbnails alone, even if A looks perfect.
+    - Compare each against the character references and storyboard. Check cast, face, hair, clothes, expression, style and continuity. Trace each visible arm and leg to its owner. Inspect hands, fingers, joints, proportions, missing, extra, fused or distorted parts and object contact. Allow natural occlusion and framing.
+    - If either passes, choose the better passing image. Otherwise retain access to A/B, keep the same character references and settings, and click **Create Image** ONCE more. Wait for C/D and inspect BOTH enlarged using the same checks. No third batch. Choose the best passing result, or if all four fail, choose the least defective of all four, prioritizing anatomy and identity. Record shot ID and residual flaw, then proceed without asking for approval.
+    - Without consistent characters, inspect the available new image(s) the same way, retry once only if none passes, then choose the best available.
+    - Return to the winner, select it and click the image's **Save / Salvar** (not Save Project). Verify a saved indicator or matching library entry and confirm the same image is active as the first frame. Reselect if necessary. If a control is unclear, inspect tooltips and the image menu. Never assume a save succeeded or animate a stale selection.
+    - On a video retry reuse the saved winner. Do not restart the image budget.
 14. Scroll the dialog down if needed and click **Create Video** ONCE.
 15. Read the result:
     - Toast *"Your video will appear in your Media Library…"* and/or *"Video: <id>"* → success. Note `S## → id` in your head.
@@ -166,7 +172,7 @@ S[##] — [3–6 word shot cue]. [Style tag] Motion starts on the very first fra
 1. Close the dialog (top-right **X**).
 2. Click **Vertical 9:16** above the preview.
 3. Right sidebar → **Media Library** → **My Media** tab → double-click the **My AI Videos** folder, sorted **Newest**. Clips still rendering show a % ring. Leave the folder and re-enter it every 30–60 s to refresh, until every S01…S[N] card is finished.
-4. If a clip **failed**, regenerate that one shot (Section 5) and keep going with the rest. Max 2 attempts per shot. If it fails twice, drop the shot and tighten the story around it.
+4. If a clip **failed**, retry only the video with that shot's saved image (Section 5, step 14) and keep going with the rest. Max 2 attempts per shot. If it fails twice, drop the shot and tighten the story around it.
 
 ### 7b. Build the timeline
 5. Drag each clip thumbnail onto **track 1** in story order: S01, S02, S03… A clip lands where you drop it, so drop each one just to the right of the previous clip. Identify clips by their title text (`S01 —`, `S02 —`…), never by position in the list.
@@ -217,6 +223,7 @@ S[##] — [3–6 word shot cue]. [Style tag] Motion starts on the very first fra
 
 > ✅ **[Title]** is ready, [duration] s, 1080×1920, [style].
 > **Download:** [link from My Videos] (VideoExpress hosts it for 40 days)
+> **Visual exceptions (only if any):** shot IDs and remaining defects after two batches.
 > **Project:** saved as "[project name]" in VideoExpress
 > **Shots:** [N] · dead air trimmed · no gaps
 > [Only if something went wrong: one line, e.g. "S09 failed twice and was cut; the story still flows."]
@@ -231,7 +238,7 @@ Report only what you actually saw on screen. If the export is still queued when 
 | Element not found | Scroll the dialog (mouse wheel over it), zoom out, or search the page for the visible label text. The "Create Video" button is often below the fold. |
 | Checkbox toggled the wrong thing | Re-read the page; element references go stale after every change. Fix the checkbox and continue. |
 | Slider won't take a value | Click the slider handle, then press Arrow Left/Right and read the shown value after each press. |
-| Image looks wrong | Regenerate once. Then keep the better one and move on. |
+| Image looks wrong | Follow §5 steps 12–13. At most two batches total per shot. |
 | Video failed or won't render | Regenerate that shot once. If it fails again, drop it and continue. |
 | "Up to 5 AI videos in parallel" | Wait 60 s and click Create Video once more. Nothing was lost. |
 | Library not updating | Leave the My AI Videos folder and re-enter it. |

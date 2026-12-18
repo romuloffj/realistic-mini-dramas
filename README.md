@@ -29,6 +29,7 @@ There's no audit, no preflight and no approval step. The agent only comes back t
 | Characters | Character Bible plus **+ Consistent Character** references |
 | Style routing | **Realistic** → *Create Video From Prompt*, Image Type **Photorealistic (Cinematic)**, Creative mode **off**. **3D / 2D / other** → Image Type 3D / 2D / Other with **Use Creative mode on** |
 | Shots | Image first, then video. 4 s clips (5 s with dialogue), motion from frame 1, no music, public gallery off |
+| Image review | With Consistent Character, wait for both new images. Enlarge EACH (magnifier or full preview). Check identity, people, face, hands, fingers, limbs and pose. If neither passes, click Create Image ONCE more and inspect both new images likewise. Pick best of all, even if flawed (report shot and defect). Select winner, click image Save/Salvar, verify saved and selected before animation. Reuse on video retry. |
 | Edit | Clips placed in order on track 1 with **Auto Align Clips** |
 | **Dead-air trim** | Every frozen or silent head and tail cut out (Cut + Delete at 40 px/s), gaps closed |
 | Export | High / FullHD 1080×1920 / MP4, with the link from **My Videos** |

@@ -5,7 +5,7 @@ description: Produce a fast-paced vertical 9:16 mini drama (TikTok / Reels / Sho
 
 # Mini Dramas in VideoExpress
 
-The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/ai-playbooks/realistic-mini-dramas/main/PLAYBOOK.md). Follow it exactly. It is self-contained.
+The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https://raw.githubusercontent.com/romuloffj/realistic-mini-dramas/main/PLAYBOOK.md). Follow it exactly. It is self-contained.
 
 ## Non-negotiables
 1. **Browser only.** Work at https://app.videoexpress.ai/. Run no code, shell, tests or file processing.
@@ -16,6 +16,7 @@ The full recipe is `../../PLAYBOOK.md` at the repository root (public URL: https
    - 3D → Image Type **3D**, Creative mode **ON**
    - 2D → Image Type **2D**, Creative mode **ON**
    - other → Image Type **Other**, Creative mode **ON**
+   With Consistent Character, wait for both new images. Enlarge EACH (magnifier or full preview). Check identity, people, face, hands, fingers, limbs and pose. If neither passes, click Create Image ONCE more and inspect both new images likewise. Pick best of all, even if flawed (report shot and defect). Select winner, click image Save/Salvar, verify saved and selected before animation. Reuse on video retry.
 5. **Fast pacing.** Shots = length ÷ 3. Generate each clip at 4 s (no dialogue) or 5 s (dialogue). Motion starts on frame 1. Lines are 8 words max, one speaker per shot.
 6. **Dead-air trim.** Before export, cut every frozen or silent head and tail on the timeline (Cut + right-click Delete, or edge drag), then **Auto Align Clips**. Leave no gaps.
 7. **Export** High / FullHD 1080×1920 / mp4, then deliver the My Videos download link.
